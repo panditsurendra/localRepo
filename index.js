@@ -4,4 +4,6 @@ console.log(a);
 
 x = 45;
 
+console.log(x-a);
+
 
