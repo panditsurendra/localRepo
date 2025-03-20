@@ -11,6 +11,9 @@ function fun(){
     console.log("Surendra")
 }
 
+function newFeatureAdd(){
+    console.log(56-67);
+}
 // =======
 // >>>>>>> parent of 6cc5feb (a new line  added)
 
