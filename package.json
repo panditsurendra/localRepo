@@ -1,0 +1,9 @@
+{
+  "name": "groq-one-page-chat",
+  "version": "1.0.0",
+  "description": "Simple one-page web app that sends user text to the Groq LLM API and displays the reply.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
